@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Music Player</title>
+  <link rel="stylesheet" href="player.css">
+</head>
+<body>
+
+  <div class="player-container">
+
+    <h2>Music Player</h2>
+
+    <input type="file" id="fileInput" multiple accept="audio/*">
+
+    <div id="songName">No song selected</div>
+
+    <div class="controls">
+      <button id="prev">⏮</button>
+      <button id="playPause">▶</button>
+      <button id="next">⏭</button>
+    </div>
+
+    <div class="progress-container">
+      <input type="range" id="progress" value="0" min="0" max="100">
+    </div>
+
+    <div class="extra-controls">
+      <button id="loopOne">Loop 1</button>
+      <button id="loopAll">Loop All</button>
+      <button id="shuffle">Shuffle</button>
+    </div>
+
+    <ul id="playlist"></ul>
+
+  </div>
+
+  <script src="player.js"></script>
+</body>
+</html>

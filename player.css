@@ -1,0 +1,121 @@
+body {
+  margin: 0; 
+  padding: 0;
+  font-family: system-ui, sans-serif;
+  background: #0f0f0f;
+  color: #e0e0e0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.player-container {
+  width: 100%;
+  max-width: 480px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+input[type="file"] {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+#songName {
+  font-size: 0.95rem;
+  color: #aaa;
+  padding: 0.75rem 1rem;
+  background: #1a1a1a;
+  border-radius: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.controls button {
+  flex: 1;
+  padding: 0.65rem;
+  background: #1a1a1a;
+  color: #e0e0e0;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.controls button:hover {
+   background: #2a2a2a; 
+}
+
+#progress {
+  width: 100%;
+  accent-color: #fff;
+  cursor: pointer;
+}
+
+.extra-controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.extra-controls button {
+  flex: 1;
+  padding: 0.5rem;
+  background: #1a1a1a;
+  color: #888;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.extra-controls button:hover,
+.extra-controls button.active {
+  background: #fff;
+  color: #0f0f0f;
+}
+
+#playlist {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+#playlist li {
+  padding: 0.6rem 1rem;
+  background: #1a1a1a;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  color: #888;
+  cursor: pointer;
+  border-left: 2px solid #333;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+#playlist li:hover { 
+  color: #e0e0e0; 
+}
+
+#playlist li.active { 
+  color: #fff; 
+  border-left-color: #fff; 
+}

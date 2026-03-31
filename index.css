@@ -1,0 +1,92 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #0f0f0f;
+  color: #e0e0e0;
+  margin: 0;
+  padding: 0;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+  position: relative;
+
+  background-image: url('image.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+
+.hero h1 {
+  font-size: clamp(2rem, 6vw, 4rem);
+  font-weight: 700;
+  margin-bottom: 0rem;
+  letter-spacing: -0.02em;
+}
+
+.hero p {
+  font-size: 1rem;
+  color: #aaa;
+  max-width: 480px;
+}
+
+.info {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 5rem 2rem;
+}
+
+.info h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 1rem;
+  margin-top: 2.5rem;
+}
+
+.info h2:first-child {
+  margin-top: 0;
+}
+
+.info ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.info ul li {
+  color: #888;
+  font-size: 0.95rem;
+  padding-left: 1rem;
+  border-left: 2px solid #333;
+}
+
+.info p {
+  color: #888;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.65rem 1.75rem;
+  background: #fff;
+  color: #0f0f0f;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: opacity 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
